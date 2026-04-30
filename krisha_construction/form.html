@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book A Call | Krisha Construction</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <div class="brand">
+        <span class="brand-mark">KC</span>
+        <div>
+          <h1>Krisha Construction</h1>
+          <p>Building Your Dreams</p>
+        </div>
+      </div>
+      <a class="cta-btn" href="index.html">Back To Home</a>
+    </div>
+  </header>
+
+  <main class="form-page">
+    <section class="form-hero">
+      <div class="container">
+        <p class="eyebrow">Project Consultation</p>
+        <h2>Book A Call With Our Team</h2>
+        <p class="form-sub">Share your project details and we will contact you with the right plan and next steps.</p>
+      </div>
+    </section>
+
+    <section class="form-section">
+      <div class="container">
+        <form class="project-form">
+          <div class="form-grid">
+            <label>Full Name
+              <input type="text" name="name" placeholder="Enter your name" required>
+            </label>
+            <label>Phone Number
+              <input type="tel" name="phone" placeholder="Enter phone number" required>
+            </label>
+            <label>Email Address
+              <input type="email" name="email" placeholder="Enter email address" required>
+            </label>
+            <label>Service Type
+              <select name="service" required>
+                <option value="">Select a service</option>
+                <option>Building Drawing</option>
+                <option>Building Permission</option>
+                <option>Building Construction</option>
+                <option>Consultancy</option>
+                <option>Surveying</option>
+                <option>Estimate</option>
+                <option>Architectural Design</option>
+                <option>Structural Design</option>
+                <option>Repairing & Reinnovation</option>
+              </select>
+            </label>
+          </div>
+
+          <label>Project Location
+            <input type="text" name="location" placeholder="City / Area">
+          </label>
+
+          <label>Project Requirement
+            <textarea name="message" rows="5" placeholder="Tell us about your project..."></textarea>
+          </label>
+
+          <button class="cta-btn form-submit" type="submit">Submit Request</button>
+        </form>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
